@@ -1,20 +1,36 @@
-# Weather Forcasting Web App
-Welcome to the Weather Forecasting App! This project provides real-time weather updates for various locations in a user-friendly and responsive interface.
+# Real-Time Weather Application
 
-🔗 Live Demo: [Click here to explore the app!](https://anjali-weather-application.netlify.app/)
+A responsive weather web application that lets users search for a location and view current weather information.
 
+## Features
+- Search by city or destination
+- Current weather conditions
+- Temperature, humidity, wind speed, and visibility
+- Weather visuals that reflect conditions
+- Responsive layout for desktop and mobile screens
 
-## Features  
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
+- Weather API integration
 
-- **Search Functionality:** Users can search for weather forecasts by entering the name of a city, country, state, or destination.  
-- **Real-Time Weather Updates:** The app displays the current weather status along with a relevant `GIF` to visually represent it.  
-- **Comprehensive Weather Details:** Users can view essential weather data, including temperature, wind speed, visibility, and humidity.  
-- **Engaging Visuals:** Animated `GIFs` enhance the user experience by dynamically representing weather conditions.  
-- **Mobile-Friendly Design:** The app is fully responsive and optimized for seamless use on mobile devices.  
+## Project Files
+- `index.html` — page structure
+- `style.css` — styling and responsive layout
+- `script.js` — search and weather-display logic
+- Weather visual assets and favicon
 
-## Files
+## Run Locally
+1. Clone this repository.
+2. Open `index.html` in a browser.
+3. If the API requires a key, configure it in the JavaScript file as instructed by the API provider. Do not commit private API keys to a public repository.
 
-- **`index.html`:** The main HTML file responsible for the structure and layout of the web page.
-- **`style.css`:** Cascading Style Sheets (CSS) file used for styling the HTML elements and making the app visually appealing.
-- **`script.js`:** JavaScript file containing the logic and functionality of the weather forecasting app.
-- **`Other Files`:** Additional GIFs used to represent different weather conditions, Favicon also.
+## Live Demo
+[Open the weather app](https://anjali-weather-application.netlify.app/)
+
+## Skills Demonstrated
+JavaScript, API integration, DOM manipulation, responsive web design, and presenting live data in a user-friendly interface.
+
+## Author
+**Shaik Shaheen** — [GitHub](https://github.com/shaheen503) · [Portfolio](https://shaheen-personal-portfolio.netlify.app)
